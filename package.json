@@ -4,6 +4,7 @@
   "description": "Blackbird, the low-level programming language for continuous-variable quantum computing, implemented in TypeScript.",
   "main": "dist/main.js",
   "scripts": {
+    "build": "npx tsc -p ./tsconfig.json",
     "test": "ts-node node_modules/jasmine/bin/jasmine"
   },
   "repository": {
