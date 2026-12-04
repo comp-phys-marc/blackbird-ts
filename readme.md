@@ -24,7 +24,7 @@ This package earned an honourable mention in the [Xanadu Software Competition in
 
 ## New in Latest Subversion
 
-- Updated readme.
+- Additional test coverage.
 
 ## Usage
 
