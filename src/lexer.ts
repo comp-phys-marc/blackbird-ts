@@ -38,7 +38,7 @@ function isMeasurement(s:string) {
  * @return Whether the character is alphanumeric.
  */
 function isAlpha(c:string): boolean {
-    if (c.match(/^[0-9a-zA-Z]+$/)) {
+    if (c && c.match(/^[0-9a-zA-Z]+$/)) {
        return true;
     }
     return false;
@@ -117,7 +117,7 @@ class Lexer {
     readComment(): string {
         let char = this.peek();
         let comment = '';
-        while(!isNewline(char)) {
+        while(char && !isNewline(char)) {
             this.readChar();
             comment += char;
             char = this.peek();
